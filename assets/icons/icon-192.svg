@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E27A"/>
+      <stop offset="35%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#AA7C11"/>
+      <stop offset="100%" stop-color="#F3D97E"/>
+    </linearGradient>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E2330"/>
+      <stop offset="100%" stop-color="#0B0D12"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="6"/>
+  <circle cx="100" cy="100" r="84" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="100" y="96" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="52" fill="url(#goldGrad)" letter-spacing="3">OM</text>
+  <text x="100" y="128" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="14" fill="#F5F5F5" letter-spacing="4">PICTURES</text>
+  <path d="M55 142 L145 142" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+</svg>
